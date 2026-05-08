@@ -22,7 +22,7 @@ I specialise in **PHP/Laravel backends**, **Vue.js & React.js frontends**, and c
 - 🏗️ Built a **KRA government tax API integration** used in live production by Kenyan businesses
 - 🛍️ Engineered **Shopify + multi-courier automation** eliminating hours of manual order processing
 - 🐳 Currently expanding into **Docker, CI/CD (GitHub Actions)**, and **AWS**
-- 📍 Aldershot, UK · Open to remote, hybrid, or on-site roles
+- 📍 UK · Open to remote, hybrid, or on-site roles
 
 ---
 
