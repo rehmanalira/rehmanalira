@@ -1,279 +1,324 @@
 <div align="center">
 
-# Abdur Rehman
+# 👋 Hi, I'm Abdur Rehman
 
-### Full Stack Engineer | PHP | Laravel | Vue.js | React.js
+### Full Stack Software Engineer | PHP • Laravel • Vue.js • React.js
 
-**4+ Years Commercial Software Engineering Experience · 3,200+ Users Supported · UK-based**
+**4+ Years Commercial Software Engineering Experience · Production Systems · REST APIs · API Integrations · 3,200+ Users Supported**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/rehmanalira)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:mabdurrehmanra@gmail.com)
+📍 **UK-based**
+
+<br>
+
+<a href="https://www.linkedin.com/in/rehmanalira">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="mailto:mabdurrehmanra@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
+</a>
+<a href="https://github.com/rehmanalira">
+  <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
 </div>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-I'm a **Full Stack Engineer and Software Engineer** with **4+ years of commercial experience** building and maintaining production web applications using **PHP, Laravel, JavaScript, MySQL and modern web technologies**.
+I'm a **Full Stack Software Engineer with 4+ years of commercial experience** building and maintaining production web applications across **e-commerce, logistics, education, invoicing, payments, and business operations**.
 
-I've worked on production systems supporting **3,200+ users across my software engineering roles**, developing applications for e-commerce, logistics, education, payments, invoicing and business operations.
+My strongest area is **backend and full-stack development**, with hands-on experience in **PHP, Laravel, CodeIgniter, JavaScript, MySQL, REST APIs, and third-party integrations**.
 
-My strongest areas are **PHP/Laravel backend development, REST APIs, database-driven applications, third-party API integrations and full-stack web development**.
+Across my professional experience, I have worked on production systems supporting **3,200+ users across different business applications**.
 
-### What I've Built
+### What I Build
 
-* 🧾 **Government Tax Integration** — Built a Laravel invoicing platform integrated with Kenya's **KRA eTIMS API** for real-time digital invoice submission.
-* 🛍️ **E-commerce Automation** — Built a Shopify and multi-courier integration platform connecting **Shopify, PostEx, Leopards and Call Courier** to automate order and dispatch workflows.
-* 🏫 **Education & Transport Platform** — Developed a multi-module school and transport management system with **role-based access control and query-level data scoping** across 5 user types.
-* 💳 **Payment Integrations** — Integrated **Stripe, PayPal, HBL, UBL and Meezan Bank APIs** for international and local payment processing.
-* 🎬 **Cinema Booking & ERP** — Developed a Laravel booking application and CodeIgniter ERP sharing a MySQL database, including seat selection and payment processing.
+* 🏗️ **Backend & Full Stack Web Applications**
+* 🔌 **REST APIs & Third-Party Integrations**
+* 🗄️ **Database-Driven Business Systems**
+* 💳 **Payment & Financial Integrations**
+* 🛒 **E-commerce & Shopify Integrations**
+* 🚚 **Logistics & Courier Integrations**
+* 📊 **Business Dashboards & Management Systems**
+* 🔐 **Role-Based Access Control & Data Scoping**
 
-I enjoy taking ownership of features end-to-end — from understanding requirements and designing solutions through development, testing, debugging and deployment.
-
-Currently based in the **UK** and open to **Laravel Developer, PHP Developer, Backend Developer, Full Stack Developer and Software Engineer** opportunities.
+I enjoy taking a business requirement and turning it into a **working, maintainable software solution**.
 
 ---
 
-## Technical Skills
+# 🛠️ Tech Stack
 
-### Backend Development
+### Backend
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square\&logo=laravel\&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square\&logo=codeigniter\&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
-![MVC](https://img.shields.io/badge/MVC-607D8B?style=flat-square)
+<p>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+</p>
 
-**PHP · Laravel · CodeIgniter 4 · REST APIs · RESTful APIs · MVC · Backend Development · API Integration · Web Application Development**
+### Frontend
 
-### Frontend Development
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square\&logo=vue.js\&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square\&logo=jquery\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square\&logo=bootstrap\&logoColor=white)
-
-**JavaScript · Vue.js · React.js · jQuery · AJAX · Bootstrap · HTML5 · CSS3 · Axios**
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white"/>
+<img src="https://img.shields.io/badge/AJAX-005571?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+</p>
 
 ### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-
-**MySQL · SQL · MSSQL · PL/SQL · Database Development · Database Integration**
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+</p>
 
 ### DevOps & Development Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=github-actions\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-
-**Git · GitHub · Docker · GitHub Actions · CI/CD · Linux CLI · Postman**
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge"/>
+</p>
 
 ### Cloud
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazon-aws\&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
 
-**AWS · Azure · AWS S3 · Cloud Deployment**
+### APIs & Integrations
 
-### Third-Party Integrations
-
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square\&logo=stripe\&logoColor=white)
-![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square\&logo=paypal\&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-96BF48?style=flat-square\&logo=shopify\&logoColor=white)
-
-**Stripe · PayPal · Shopify API · Google Maps API · KRA eTIMS API · Payment Gateway Integration · Courier API Integration**
+<p>
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
+<img src="https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</p>
 
 ---
 
-# Featured Projects
+# 🚀 Featured Projects
 
 ## 🧾 KRA eTIMS Invoicing System
 
 **Laravel · PHP · MySQL · REST API · Government API Integration**
 
-Production-oriented invoicing platform integrating with Kenya's **KRA eTIMS tax authority API**.
+A business invoicing application integrating with the **KRA eTIMS API** for electronic tax-processing workflows.
 
-### Key Features
+### Key Engineering Work
 
-* Real-time invoice submission through the KRA eTIMS API
-* Multi-business / multi-tenant architecture
-* Digital invoice generation
-* PDF invoice generation
-* Compliance audit trail
-* REST API integration
-* Database-driven invoicing workflows
+* 🔌 Integrated external government API services
+* 🧾 Built invoice generation and processing workflows
+* 📄 Implemented PDF invoice generation
+* 🏢 Supported multi-business workflows
+* 🔍 Added audit and transaction tracking
+* ⚙️ Developed Laravel backend services and business logic
+* 🔄 Worked with REST-based API communication
 
 **Repository:**
-https://github.com/rehmanalira/laravel-etims-invoicing
+`https://github.com/rehmanalira/laravel-etims-invoicing`
 
 ---
 
-## 🛍️ Shopify & Multi-Courier Integration
+## 🛒 Shopify & Multi-Courier Integration
 
 **Laravel · PHP · Vue.js · MySQL · Shopify API · Courier APIs**
 
-E-commerce fulfilment automation connecting Shopify stores with multiple courier platforms.
+An integration platform connecting **Shopify order workflows with multiple courier services**.
 
-### Key Features
+### Key Engineering Work
 
-* Shopify product and order synchronisation
-* Multi-courier API integration
-* PostEx integration
-* Leopards integration
-* Call Courier integration
-* Bulk dispatch workflows
-* Background job processing
-* Laravel queue-based processing
-* Tracking status synchronisation
+* 🛍️ Shopify product and order synchronisation
+* 🚚 Multi-courier API integration
+* 📦 Dispatch and shipment workflows
+* 🔄 Order status synchronisation
+* 📍 Shipment tracking
+* ⚡ Bulk processing
+* 🔁 Background jobs and queue-based processing
 
-The system was designed to replace repetitive manual order-processing workflows with automated dispatch operations.
+**Integrations:**
+
+`Shopify` · `PostEx` · `Leopards` · `Call Courier`
 
 **Repository:**
-https://github.com/rehmanalira/shopify-courier-integration
+`https://github.com/rehmanalira/shopify-courier-integration`
 
 ---
 
-## 🏫 School & Transport Management System
+## 🎓 School & Transport Management System
 
-**CodeIgniter 4 · PHP · MySQL · jQuery · AJAX**
+**CodeIgniter 4 · PHP · MySQL · JavaScript · jQuery · AJAX**
 
-Multi-module management platform developed to digitise school administration and student transport operations.
+A production management system covering **education and transportation workflows**.
 
-### Key Features
+### Key Engineering Work
 
-* Role-based access control
-* 5 user types:
-
-  * Admin
-  * Teacher
-  * Transport Manager
-  * Driver
-  * Parent
-* Query-level data scoping
-* Trip scheduling
-* Route management
-* Quotation generation
-* Cost breakdown
-* Operational dashboards
-* Database-driven workflows
+* 🔐 Role-Based Access Control
+* 👥 Multiple user types
+* 🔎 Query-level data scoping
+* 🚌 Route and transport management
+* 🎓 Student management workflows
+* 📋 Trip and quotation management
+* ⚡ AJAX-based interfaces
+* 📊 Database-driven management functionality
 
 **Repository:**
-https://github.com/rehmanalira/school-transport-management
+`https://github.com/rehmanalira/school-transport-management`
 
 ---
 
-## 🎬 Cinema Booking & ERP System
+## 🎬 Cinema Booking & ERP
 
-**Laravel · CodeIgniter · MySQL · Stripe · JavaScript**
+**Laravel · CodeIgniter · PHP · MySQL · JavaScript · Stripe**
 
-Dual-application architecture consisting of a public cinema booking application and an internal ERP system sharing a common MySQL database.
+A cinema booking and business management solution combining customer-facing booking functionality with internal operational workflows.
 
-### Key Features
+### Key Engineering Work
 
-* Interactive cinema seat selection
-* Online ticket booking
-* Payment gateway integration
-* Shared database architecture
-* Real-time inventory synchronisation
-* Internal ERP management panel
-* Laravel customer-facing application
-* CodeIgniter administration system
+* 🎟️ Online seat selection
+* 📅 Booking workflows
+* 💳 Stripe payment integration
+* 🗄️ Database-driven inventory
+* 📊 ERP functionality
+* 🔄 Operational data synchronisation
+* 🏗️ Structured MVC application architecture
 
 **Repository:**
-https://github.com/rehmanalira/cinema-booking-erp
+`https://github.com/rehmanalira/cinema-booking-erp`
 
 ---
 
-# Professional Experience
+# 💼 Professional Experience
 
 ### Software Engineer — Tuzidi
 
-**October 2023 – January 2025 · Nairobi, Kenya**
+**Oct 2023 – Jan 2025**
 
-Production software engineering across invoicing, education and transport management.
+Worked on production web applications supporting **2,000+ users** across invoicing, education, and transportation workflows.
 
-* Built and maintained applications supporting **2,000+ users**.
-* Developed a Laravel/PHP invoicing platform integrated with the **KRA eTIMS government tax API**.
-* Built a multi-module school and transport management platform using **CodeIgniter 4, PHP and MySQL**.
-* Implemented role-based access control and query-level data scoping across 5 user types.
-* Developed PDF generation, dashboard analytics and audit trail functionality.
-* Worked across requirements gathering, architecture, development, testing and deployment.
+**Highlights**
 
-**Core Technologies:** PHP · Laravel · CodeIgniter · MySQL · REST APIs · JavaScript · jQuery · AJAX · Bootstrap · Git
+* Developed backend functionality using **PHP, Laravel and CodeIgniter 4**
+* Integrated **KRA eTIMS** for electronic tax-processing workflows
+* Designed and maintained **REST API integrations**
+* Implemented **role-based access control and query-level data scoping**
+* Developed PDF generation, dashboards, analytics and audit functionality
+* Worked extensively with **MySQL and database-driven applications**
+* Participated across requirements, development, testing, deployment and maintenance
+
+**Technologies:**
+`PHP` `Laravel` `CodeIgniter 4` `MySQL` `REST APIs` `JavaScript` `jQuery` `AJAX` `Bootstrap` `Git`
 
 ---
 
 ### Web Developer — Al Nahar Solution
 
-**May 2020 – January 2023 · Pakistan**
+**May 2020 – Jan 2023**
 
-Production PHP/Laravel development across retail, logistics, e-commerce and business applications.
+Developed and maintained production web applications supporting **1,200+ users** across retail, logistics, e-commerce and business operations.
 
-* Built and maintained applications supporting **1,200+ users**.
-* Developed PHP/Laravel backend applications for international and local clients.
-* Integrated **Stripe, PayPal, HBL, UBL and Meezan Bank APIs**.
-* Built Shopify and multi-courier integrations connecting Shopify with PostEx, Leopards and Call Courier.
-* Developed a cinema booking and ERP system using Laravel, CodeIgniter and MySQL.
-* Delivered client applications according to requirements and deadlines while maintaining MVC-based codebases.
+**Highlights**
 
-**Core Technologies:** PHP · Laravel · CodeIgniter · MySQL · Shopify API · Stripe · PayPal · Vue.js · JavaScript · jQuery · Bootstrap · Git
+* Built backend applications using **PHP, Laravel and CodeIgniter**
+* Integrated **Stripe, PayPal, HBL, UBL and Meezan Bank**
+* Developed **Shopify and courier API integrations**
+* Worked on cinema booking and ERP applications
+* Built database-driven business functionality using **MySQL**
+* Maintained structured MVC-based applications
+* Developed frontend functionality using **Vue.js, JavaScript, jQuery and Bootstrap**
 
----
-
-# Education
-
-### MSc Information Technology
-
-**University of the West of Scotland**
-2025 – 2026
-
-### BSc Computer Science
-
-**Government College University, Faisalabad**
-2019 – 2023
+**Technologies:**
+`PHP` `Laravel` `CodeIgniter` `MySQL` `JavaScript` `Vue.js` `REST APIs` `Shopify API` `Stripe` `PayPal` `Git`
 
 ---
 
-# Currently Building
+# 📈 GitHub Activity
 
-I'm continuing to strengthen my engineering capabilities in:
+<div align="center">
 
-* Docker & containerised development
-* GitHub Actions and CI/CD
-* AWS
-* Cloud deployment
-* Production-ready application architecture
-* Modern React development
-* Backend API architecture
-* Data structures and algorithms
+<img src="https://github-readme-stats.vercel.app/api?username=rehmanalira&show_icons=true&hide_border=true&count_private=true" alt="Abdur Rehman GitHub Stats"/>
 
----
+<br><br>
 
-# Professional Focus
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehmanalira&layout=compact&hide_border=true" alt="Top Languages"/>
 
-I'm currently interested in opportunities involving:
-
-**Laravel Developer**
-**PHP Developer**
-**Backend Developer**
-**Full Stack Developer**
-**Software Engineer**
-**PHP/Laravel Developer**
-**Backend Engineer**
-
-Open to **remote, hybrid and on-site opportunities across the UK**.
+</div>
 
 ---
 
-## Connect
+# 🔨 Currently Building
 
-**LinkedIn:**
-https://linkedin.com/in/rehmanalira
+I'm actively strengthening my software engineering capabilities through **practical, production-oriented projects**.
 
-**Email:**
-[mabdurrehmanra@gmail.com](mailto:mabdurrehmanra@gmail.com)
+### Current focus
+
+* 🐳 Dockerised application development
+* 🔄 GitHub Actions & CI/CD
+* ☁️ AWS deployment and cloud architecture
+* ⚛️ Modern React development
+* 🔌 Backend API architecture
+* 🗄️ Database design and optimisation
+* 🧪 Testing and application reliability
+* 🧠 Data Structures & Algorithms
+* 🚀 Deploying complete applications rather than tutorial-only projects
+
+> **My goal is to build software that solves real problems and can be demonstrated through working applications, code, architecture and measurable outcomes.**
+
+---
+
+# 🎯 Professional Focus
+
+I'm currently open to opportunities in:
+
+**Software Engineering · Full Stack Development · Backend Development · PHP Development · Laravel Development**
+
+I'm particularly interested in working on:
+
+* Production web applications
+* Backend systems
+* REST APIs
+* SaaS products
+* E-commerce platforms
+* API integrations
+* Database-driven applications
+* Cloud and modern development workflows
+
+---
+
+# 🎓 Education
+
+**MSc Information Technology**
+University of the West of Scotland · 2025–2026
+
+**BSc Computer Science**
+Government College University Faisalabad · 2019–2023
+
+---
+
+# 📫 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rehmanalira">
+<img src="https://img.shields.io/badge/LinkedIn-Abdur%20Rehman-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:mabdurrehmanra@gmail.com">
+<img src="https://img.shields.io/badge/Email-mabdurrehmanra%40gmail.com-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+<br><br>
+
+**UK-based Software Engineer · Open to Software Engineering Opportunities**
+
+</div>
