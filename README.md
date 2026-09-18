@@ -242,17 +242,16 @@ Developed and maintained production web applications supporting **1,200+ users**
 
 ---
 
-# 📈 GitHub Activity
+# 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rehmanalira&show_icons=true&hide_border=true&count_private=true" alt="Abdur Rehman GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rehmanalira&show_icons=true&hide_border=true&count_private=true" height="170" alt="GitHub Statistics"/>
 
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehmanalira&layout=compact&hide_border=true" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehmanalira&layout=compact&hide_border=true" height="170" alt="Most Used Languages"/>
 
 </div>
+
 
 ---
 
